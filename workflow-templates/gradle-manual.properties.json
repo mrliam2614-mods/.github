@@ -1,0 +1,8 @@
+{
+  "name": "Manual Gradle build",
+  "description": "Optional, manually triggered Gradle wrapper build. No release or artifact upload.",
+  "iconName": "octicon workflow",
+  "categories": [
+    "Java"
+  ]
+}

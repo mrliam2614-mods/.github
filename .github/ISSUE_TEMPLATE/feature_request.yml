@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest a new feature or an improvement to existing behavior.
+title: '[Feature]: '
+body:
+- type: textarea
+  id: problem
+  attributes:
+    label: Problem or use case
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Proposed behavior
+  validations:
+    required: true
+- type: textarea
+  id: alternatives
+  attributes:
+    label: Alternatives considered
+  validations:
+    required: false
+- type: textarea
+  id: scope
+  attributes:
+    label: Compatibility or configuration considerations
+    description: Relevant versions, loaders, dependencies or migration concerns.
+  validations:
+    required: false

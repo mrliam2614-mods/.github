@@ -1,0 +1,78 @@
+name: Compatibility issue
+description: Report a problem with a Minecraft version, loader, dependency or another mod.
+title: '[Compatibility]: '
+body:
+- type: input
+  id: project_version
+  attributes:
+    label: Project version
+    description: Exact mod or library version, not just the Minecraft version.
+  validations:
+    required: true
+- type: input
+  id: minecraft
+  attributes:
+    label: Minecraft version
+    description: Enter N/A for tooling or libraries where it does not apply.
+  validations:
+    required: true
+- type: dropdown
+  id: loader
+  attributes:
+    label: Mod loader
+    options:
+    - Fabric
+    - Forge
+    - NeoForge
+    - Quilt
+    - Not applicable (library or tooling)
+    - Other / unknown
+  validations:
+    required: true
+- type: input
+  id: loader_version
+  attributes:
+    label: Loader version
+    description: Enter N/A if it does not apply.
+  validations:
+    required: false
+- type: input
+  id: java
+  attributes:
+    label: Java version
+    description: Include the major version or java -version output.
+  validations:
+    required: false
+- type: textarea
+  id: other
+  attributes:
+    label: Affected mod or dependency
+    description: Include its exact version and a project link if available.
+  validations:
+    required: true
+- type: textarea
+  id: behavior
+  attributes:
+    label: Observed behavior
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Reproduction steps
+    description: A minimal mod list and whether each mod works separately.
+  validations:
+    required: true
+- type: textarea
+  id: logs
+  attributes:
+    label: Logs or crash report
+    description: Remove credentials and personal data.
+  validations:
+    required: false
+- type: textarea
+  id: known
+  attributes:
+    label: Known working combinations
+  validations:
+    required: false
